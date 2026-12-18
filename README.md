@@ -2,7 +2,7 @@
 
 A responsive web application that allows users to browse, search, and filter countries around the world, complete with a light/dark mode theme switcher.
 
-🔗 **[Live Demo](#)** *(Replace `#` with your deployed site URL)*
+🔗 **[Live Demo](https://baig-ariba.github.io/CountryREST/)** 
 
 ---
 
@@ -21,7 +21,7 @@ A responsive web application that allows users to browse, search, and filter cou
 
 * **React** (`App.js` & modular components)
 * **CSS3** (Custom properties/variables for theming, Flexbox/Grid for responsive layouts)
-* **[REST Countries API](https://restcountries.com)** *(Update if using a different API or local JSON)*
+* **[REST Countries API](https://restcountries.com)** 
 
 ---
 
@@ -69,10 +69,6 @@ Follow these steps to run the project locally on your machine.
    npm start
    ```
    Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
----
-
-*(Tip: Add screenshots to your `public/` folder and update the file names above)*
 
 ---
 
