@@ -42,7 +42,6 @@ Open index.html directly in your browser or run it using a local development ser
 
 ### Project Structure
 
-ASCII
 ├── public/              # Static assets and icons
 ├── src/
 │   ├── components/      # Country cards, search bar, filter dropdown, theme toggle
