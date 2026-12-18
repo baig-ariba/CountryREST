@@ -19,7 +19,8 @@ A responsive web application that allows users to browse, search, and filter cou
 
 ## 🛠️ Built With
 
-* **React** (`App.js` & modular components)
+* **TypeScript** (`App.js` & modular components)
+* **HTML** (the webpage)
 * **CSS3** (Custom properties/variables for theming, Flexbox/Grid for responsive layouts)
 * **[REST Countries API](https://restcountries.com)** 
 
