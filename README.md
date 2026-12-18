@@ -72,12 +72,6 @@ Follow these steps to run the project locally on your machine.
 
 ---
 
-## 📸 Screenshots
-
-| Light Mode | Dark Mode |
-| :---: | :---: |
-| ![Light Mode Preview](./public/screenshot-light.png) | ![Dark Mode Preview](./public/screenshot-dark.png) |
-
 *(Tip: Add screenshots to your `public/` folder and update the file names above)*
 
 ---
