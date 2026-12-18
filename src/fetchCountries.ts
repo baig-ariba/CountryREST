@@ -1,5 +1,5 @@
 import { Country } from "./country.js";
-import allCountries from "../rest-countries-api-with-color-theme-switcher-master/data.json" with { type: "json" };
+// import allCountries from "../rest-countries-api-with-color-theme-switcher-master/data.json" with { type: "json" };
 
 //const fallbackCountries: Country[] = allCountries as unknown as Country[];
 
